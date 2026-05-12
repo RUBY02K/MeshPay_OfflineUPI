@@ -1,4 +1,4 @@
-package com.demo.upimesh.crypto;
+package com.ruby.offlineupi.crypto;
 
 import jakarta.annotation.PostConstruct;
 import org.slf4j.Logger;

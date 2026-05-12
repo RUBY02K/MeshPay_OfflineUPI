@@ -1,9 +1,9 @@
-package com.demo.upimesh.service;
+package com.ruby.offlineupi.service;
 
-import com.demo.upimesh.crypto.HybridCryptoService;
-import com.demo.upimesh.model.MeshPacket;
-import com.demo.upimesh.model.PaymentInstruction;
-import com.demo.upimesh.model.Transaction;
+import com.ruby.offlineupi.crypto.HybridCryptoService;
+import com.ruby.offlineupi.model.MeshPacket;
+import com.ruby.offlineupi.model.PaymentInstruction;
+import com.ruby.offlineupi.model.Transaction;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;

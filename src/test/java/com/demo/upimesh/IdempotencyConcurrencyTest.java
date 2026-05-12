@@ -1,13 +1,13 @@
-package com.demo.upimesh;
+package com.ruby.upimesh;
 
-import com.demo.upimesh.crypto.HybridCryptoService;
-import com.demo.upimesh.crypto.ServerKeyHolder;
-import com.demo.upimesh.model.MeshPacket;
-import com.demo.upimesh.model.PaymentInstruction;
-import com.demo.upimesh.model.AccountRepository;
-import com.demo.upimesh.service.BridgeIngestionService;
-import com.demo.upimesh.service.DemoService;
-import com.demo.upimesh.service.IdempotencyService;
+import com.ruby.offlineupi.crypto.HybridCryptoService;
+import com.ruby.offlineupi.crypto.ServerKeyHolder;
+import com.ruby.offlineupi.model.MeshPacket;
+import com.ruby.offlineupi.model.PaymentInstruction;
+import com.ruby.offlineupi.model.AccountRepository;
+import com.ruby.offlineupi.service.BridgeIngestionService;
+import com.ruby.offlineupi.service.DemoService;
+import com.ruby.offlineupi.service.IdempotencyService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

@@ -1,6 +1,6 @@
-package com.demo.upimesh.service;
+package com.ruby.offlineupi.service;
 
-import com.demo.upimesh.model.MeshPacket;
+import com.ruby.offlineupi.model.MeshPacket;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
@@ -32,12 +32,20 @@ public class MeshSimulatorService {
     }
 
     private void seedDefaultDevices() {
-        devices.put("phone-alice",   new VirtualDevice("phone-alice",   false));
-        devices.put("phone-stranger1", new VirtualDevice("phone-stranger1", false));
-        devices.put("phone-stranger2", new VirtualDevice("phone-stranger2", false));
-        devices.put("phone-stranger3", new VirtualDevice("phone-stranger3", false));
-        devices.put("phone-bridge",  new VirtualDevice("phone-bridge",  true));
-    }
+        devices.put("ruby-phone",
+                new VirtualDevice("ruby-phone", false, "🟢 Strong"));
+
+        devices.put("hostel-node",
+                new VirtualDevice("hostel-node", false, "🟡 Medium"));
+
+        devices.put("metro-node",
+                new VirtualDevice("metro-node", false, "🔴 Weak"));
+
+        devices.put("relay-node",
+                new VirtualDevice("relay-node", false, "🟡 Medium"));
+
+        devices.put("bridge-relay",
+                new VirtualDevice("bridge-relay", true, "🟢 Strong"));}
 
     public Collection<VirtualDevice> getDevices() {
         return devices.values();

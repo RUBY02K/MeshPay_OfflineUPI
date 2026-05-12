@@ -1,4 +1,4 @@
-package com.demo.upimesh.service;
+package com.ruby.offlineupi.service;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.scheduling.annotation.Scheduled;

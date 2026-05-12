@@ -1,8 +1,8 @@
-package com.demo.upimesh.controller;
+package com.ruby.offlineupi.controller;
 
-import com.demo.upimesh.crypto.ServerKeyHolder;
-import com.demo.upimesh.model.*;
-import com.demo.upimesh.service.*;
+import com.ruby.offlineupi.crypto.ServerKeyHolder;
+import com.ruby.offlineupi.model.*;
+import com.ruby.offlineupi.service.*;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

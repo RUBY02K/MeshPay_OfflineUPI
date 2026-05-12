@@ -1,6 +1,6 @@
-package com.demo.upimesh.service;
+package com.ruby.offlineupi.service;
 
-import com.demo.upimesh.model.MeshPacket;
+import com.ruby.offlineupi.model.MeshPacket;
 
 import java.util.Collection;
 import java.util.Map;
@@ -16,16 +16,20 @@ public class VirtualDevice {
 
     private final String deviceId;
     private final boolean hasInternet;
+    private final String signalStrength;
     private final Map<String, MeshPacket> heldPackets = new ConcurrentHashMap<>();
 
-    public VirtualDevice(String deviceId, boolean hasInternet) {
+    public VirtualDevice(String deviceId, boolean hasInternet , String signalStrength) {
         this.deviceId = deviceId;
         this.hasInternet = hasInternet;
+        this.signalStrength = signalStrength;
     }
 
     public String getDeviceId() { return deviceId; }
     public boolean hasInternet() { return hasInternet; }
-
+    public String getSignalStrength() {
+        return signalStrength;
+    }
     public void hold(MeshPacket packet) {
         heldPackets.putIfAbsent(packet.getPacketId(), packet);
     }

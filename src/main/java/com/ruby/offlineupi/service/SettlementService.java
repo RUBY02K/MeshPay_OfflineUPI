@@ -1,10 +1,10 @@
-package com.demo.upimesh.service;
+package com.ruby.offlineupi.service;
 
-import com.demo.upimesh.model.Account;
-import com.demo.upimesh.model.AccountRepository;
-import com.demo.upimesh.model.PaymentInstruction;
-import com.demo.upimesh.model.Transaction;
-import com.demo.upimesh.model.TransactionRepository;
+import com.ruby.offlineupi.model.Account;
+import com.ruby.offlineupi.model.AccountRepository;
+import com.ruby.offlineupi.model.PaymentInstruction;
+import com.ruby.offlineupi.model.Transaction;
+import com.ruby.offlineupi.model.TransactionRepository;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;

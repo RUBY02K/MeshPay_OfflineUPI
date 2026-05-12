@@ -1,11 +1,11 @@
-package com.demo.upimesh.service;
+package com.ruby.offlineupi.service;
 
-import com.demo.upimesh.crypto.HybridCryptoService;
-import com.demo.upimesh.crypto.ServerKeyHolder;
-import com.demo.upimesh.model.Account;
-import com.demo.upimesh.model.AccountRepository;
-import com.demo.upimesh.model.MeshPacket;
-import com.demo.upimesh.model.PaymentInstruction;
+import com.ruby.offlineupi.crypto.HybridCryptoService;
+import com.ruby.offlineupi.crypto.ServerKeyHolder;
+import com.ruby.offlineupi.model.Account;
+import com.ruby.offlineupi.model.AccountRepository;
+import com.ruby.offlineupi.model.MeshPacket;
+import com.ruby.offlineupi.model.PaymentInstruction;
 import jakarta.annotation.PostConstruct;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -34,10 +34,10 @@ public class DemoService {
     @PostConstruct
     public void seedAccounts() {
         if (accounts.count() == 0) {
-            accounts.save(new Account("alice@demo", "Alice",   new BigDecimal("5000.00")));
-            accounts.save(new Account("bob@demo",   "Bob",     new BigDecimal("1000.00")));
-            accounts.save(new Account("carol@demo", "Carol",   new BigDecimal("2500.00")));
-            accounts.save(new Account("dave@demo",  "Dave",    new BigDecimal("500.00")));
+            accounts.save(new Account("ruby@upi", "Ruby", new BigDecimal("5000")));
+            accounts.save(new Account("aryan@upi", "Aryan", new BigDecimal("3000")));
+            accounts.save(new Account("piya@upi", "Riya", new BigDecimal("7000")));
+            accounts.save(new Account("aditya@upi", "Aditya", new BigDecimal("2000")));
             log.info("Seeded 4 demo accounts");
         }
     }
